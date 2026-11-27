@@ -1,0 +1,162 @@
+.web-app-section {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1440px;
+    padding: 66px 32px 72px;
+    margin: 0 auto;
+}
+
+.web-app-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.web-app-card--wide {
+    grid-column: span 2;
+}
+
+.web-app-card__media {
+    display: grid;
+    width: 100%;
+    height: clamp(280px, 42vw, 420px);
+    padding: 14px;
+    border: 0;
+    overflow: hidden;
+    background: var(--paper);
+    place-items: center;
+}
+
+.web-app-card__media video {
+    display: block;
+    width: auto;
+    height: var(--web-app-video-height, 100%);
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.web-app-card--palmier .web-app-card__media video {
+    clip-path: inset(0 4%);
+    transform: scaleX(1.12);
+}
+
+.web-app-card__navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 28px;
+    padding: 0 14px;
+}
+
+.web-app-card__navigation--placeholder {
+    visibility: hidden;
+}
+
+.web-app-card__dots {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.web-app-card__arrow,
+.web-app-card__dot {
+    display: grid;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+.web-app-card__arrow {
+    width: 24px;
+    height: 24px;
+    color: var(--ink);
+    font: 24px/1 Helvetica, Arial, sans-serif;
+}
+
+.web-app-card__dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #bbb8b1;
+}
+
+.web-app-card__dot[aria-current="true"] {
+    background: var(--ink);
+    transform: scale(1.08);
+}
+
+.web-app-card__body {
+    flex: 1;
+    min-height: 165px;
+    padding: 18px 17px 22px;
+}
+
+.web-app-card__body h2 {
+    margin: 0;
+    font-size: 27px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.web-app-card__body p {
+    margin: 10px 0 0;
+    font: 13px/1.4 Arial, sans-serif;
+}
+
+.web-app-card__tags {
+    display: flex;
+    gap: 5px;
+    padding: 0;
+    margin: 14px 0 0;
+    list-style: none;
+}
+
+.web-app-card__tags li {
+    padding: 4px 6px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--muted);
+    font: 11px/1 Arial, sans-serif;
+}
+
+@media (max-width: 720px) {
+    .web-app-section {
+        padding: 46px 20px 54px;
+        grid-template-columns: 1fr;
+    }
+
+    .web-app-card {
+        width: 100%;
+    }
+
+    .web-app-card--wide {
+        grid-column: span 1;
+    }
+
+    .web-app-card__body {
+        min-height: 150px;
+        padding: 14px 12px 17px;
+    }
+
+    .web-app-card__media {
+        height: clamp(240px, 56vw, 360px);
+    }
+
+    .web-app-card__navigation {
+        min-height: 26px;
+    }
+
+    .web-app-card__body h2 {
+        font-size: 22px;
+    }
+}
+
+@media (min-width: 721px) and (max-width: 900px) {
+    .web-app-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

@@ -461,6 +461,7 @@ a:hover{
 
 /* Each image keeps its scale when the navigation order changes. */
 .title-navigation-link[data-cube-category="about"] img { width: 131px; }
+.title-navigation-link[data-cube-category="webApp"] img { width: 240px; }
 .title-navigation-link[data-cube-category="paintings"] img { width: 473px; }
 .title-navigation-link[data-cube-category="graphicDesign"] img { width: 369px; }
 .title-navigation-link[data-cube-category="digital"] img { width: 160px; }
@@ -582,6 +583,7 @@ a:hover{
   }
 
   .title-navigation-link[data-cube-category="about"] img { width: 85px; }
+  .title-navigation-link[data-cube-category="webApp"] img { width: 156px; }
   .title-navigation-link[data-cube-category="paintings"] img { width: 307px; }
   .title-navigation-link[data-cube-category="graphicDesign"] img { width: 240px; }
   .title-navigation-link[data-cube-category="digital"] img { width: 104px; }

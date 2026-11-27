@@ -22,8 +22,8 @@ window.INFINITE_GALLERY_MEDIA = {
       "label": "Videos"
     }
   ],
-  "itemCount": 110,
-  "mediaCount": 179,
+  "itemCount": 118,
+  "mediaCount": 187,
   "items": [
     {
       "id": "paintings-1",
@@ -66,19 +66,19 @@ window.INFINITE_GALLERY_MEDIA = {
       "title": "Avijjā",
       "media": [
         {
-          "src": "assets/img/paintings/Avijjā-1.png",
+          "src": "assets/img/paintings/Avijjā-1.png",
           "type": "image",
           "width": 809,
           "height": 1008
         },
         {
-          "src": "assets/img/paintings/Avijjā-2.png",
+          "src": "assets/img/paintings/Avijjā-2.png",
           "type": "image",
           "width": 1095,
           "height": 961
         },
         {
-          "src": "assets/img/paintings/Avijjā-3.png",
+          "src": "assets/img/paintings/Avijjā-3.png",
           "type": "image",
           "width": 756,
           "height": 965
@@ -92,7 +92,7 @@ window.INFINITE_GALLERY_MEDIA = {
       "title": "blå",
       "media": [
         {
-          "src": "assets/img/paintings/blå.png",
+          "src": "assets/img/paintings/blå.png",
           "type": "image",
           "width": 823,
           "height": 778
@@ -154,7 +154,7 @@ window.INFINITE_GALLERY_MEDIA = {
           "height": 778
         },
         {
-          "src": "assets/img/paintings/fragmentation-2-web.mov",
+          "src": "assets/img/paintings/fragmentation-2.mov",
           "type": "video",
           "width": 16,
           "height": 9
@@ -163,6 +163,20 @@ window.INFINITE_GALLERY_MEDIA = {
     },
     {
       "id": "paintings-9",
+      "category": "paintings",
+      "collection": "Paintings",
+      "title": "fragmentation-2-web",
+      "media": [
+        {
+          "src": "assets/img/paintings/fragmentation-2-web.mov",
+          "type": "video",
+          "width": 16,
+          "height": 9
+        }
+      ]
+    },
+    {
+      "id": "paintings-10",
       "category": "paintings",
       "collection": "Paintings",
       "title": "her",
@@ -188,7 +202,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-10",
+      "id": "paintings-11",
       "category": "paintings",
       "collection": "Paintings",
       "title": "Herfra",
@@ -226,13 +240,13 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-11",
+      "id": "paintings-12",
       "category": "paintings",
       "collection": "Paintings",
       "title": "Idaṃ",
       "media": [
         {
-          "src": "assets/img/paintings/Idaṃ.png",
+          "src": "assets/img/paintings/Idaṃ.png",
           "type": "image",
           "width": 823,
           "height": 778
@@ -240,7 +254,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-12",
+      "id": "paintings-13",
       "category": "paintings",
       "collection": "Paintings",
       "title": "International-communication",
@@ -266,7 +280,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-13",
+      "id": "paintings-14",
       "category": "paintings",
       "collection": "Paintings",
       "title": "It's Nooni",
@@ -286,19 +300,19 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-14",
+      "id": "paintings-15",
       "category": "paintings",
       "collection": "Paintings",
       "title": "Kalyāṇa-mittatā",
       "media": [
         {
-          "src": "assets/img/paintings/Kalyāṇa-mittatā-1.png",
+          "src": "assets/img/paintings/Kalyāṇa-mittatā-1.png",
           "type": "image",
           "width": 823,
           "height": 778
         },
         {
-          "src": "assets/img/paintings/Kalyāṇa-mittatā-2.png",
+          "src": "assets/img/paintings/Kalyāṇa-mittatā-2.png",
           "type": "image",
           "width": 823,
           "height": 778
@@ -306,7 +320,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-15",
+      "id": "paintings-16",
       "category": "paintings",
       "collection": "Paintings",
       "title": "knust",
@@ -326,7 +340,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-16",
+      "id": "paintings-17",
       "category": "paintings",
       "collection": "Paintings",
       "title": "Laya",
@@ -361,10 +375,24 @@ window.INFINITE_GALLERY_MEDIA = {
       "id": "paintings-18",
       "category": "paintings",
       "collection": "Paintings",
+      "title": "Lysergic Scrawl",
+      "media": [
+        {
+          "src": "assets/img/paintings/Lysergic Scrawl.png",
+          "type": "image",
+          "width": 1447,
+          "height": 1869
+        }
+      ]
+    },
+    {
+      "id": "paintings-19",
+      "category": "paintings",
+      "collection": "Paintings",
       "title": "nāga",
       "media": [
         {
-          "src": "assets/img/paintings/nāga.png",
+          "src": "assets/img/paintings/nāga.png",
           "type": "image",
           "width": 823,
           "height": 778
@@ -372,7 +400,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-19",
+      "id": "paintings-20",
       "category": "paintings",
       "collection": "Paintings",
       "title": "Neither",
@@ -398,7 +426,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-20",
+      "id": "paintings-21",
       "category": "paintings",
       "collection": "Paintings",
       "title": "octagons",
@@ -424,7 +452,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-21",
+      "id": "paintings-22",
       "category": "paintings",
       "collection": "Paintings",
       "title": "oud",
@@ -438,7 +466,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-22",
+      "id": "paintings-23",
       "category": "paintings",
       "collection": "Paintings",
       "title": "Painting.720",
@@ -452,7 +480,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-23",
+      "id": "paintings-24",
       "category": "paintings",
       "collection": "Paintings",
       "title": "Pralaya",
@@ -466,7 +494,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-24",
+      "id": "paintings-25",
       "category": "paintings",
       "collection": "Paintings",
       "title": "Ram Dass",
@@ -486,57 +514,13 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-25",
+      "id": "paintings-26",
       "category": "paintings",
       "collection": "Paintings",
       "title": "Rūpa",
       "media": [
         {
-          "src": "assets/img/paintings/Rūpa.png",
-          "type": "image",
-          "width": 823,
-          "height": 778
-        }
-      ]
-    },
-    {
-      "id": "paintings-26",
-      "category": "paintings",
-      "collection": "Paintings",
-      "title": "Sabhāva",
-      "media": [
-        {
-          "src": "assets/img/paintings/Sabhāva-1.png",
-          "type": "image",
-          "width": 823,
-          "height": 778
-        },
-        {
-          "src": "assets/img/paintings/Sabhāva-2.mp4",
-          "type": "video",
-          "width": 16,
-          "height": 9
-        },
-        {
-          "src": "assets/img/paintings/Sabhāva-3.png",
-          "type": "image",
-          "width": 823,
-          "height": 778
-        },
-        {
-          "src": "assets/img/paintings/Sabhāva-4.png",
-          "type": "image",
-          "width": 823,
-          "height": 778
-        },
-        {
-          "src": "assets/img/paintings/Sabhāva-5.png",
-          "type": "image",
-          "width": 823,
-          "height": 778
-        },
-        {
-          "src": "assets/img/paintings/Sabhāva-6.png",
+          "src": "assets/img/paintings/Rūpa.png",
           "type": "image",
           "width": 823,
           "height": 778
@@ -547,10 +531,40 @@ window.INFINITE_GALLERY_MEDIA = {
       "id": "paintings-27",
       "category": "paintings",
       "collection": "Paintings",
-      "title": "Sāṃkhya",
+      "title": "Sabhāva",
       "media": [
         {
-          "src": "assets/img/paintings/Sāṃkhya.png",
+          "src": "assets/img/paintings/Sabhāva-1.png",
+          "type": "image",
+          "width": 823,
+          "height": 778
+        },
+        {
+          "src": "assets/img/paintings/Sabhāva-2.mp4",
+          "type": "video",
+          "width": 16,
+          "height": 9
+        },
+        {
+          "src": "assets/img/paintings/Sabhāva-3.png",
+          "type": "image",
+          "width": 823,
+          "height": 778
+        },
+        {
+          "src": "assets/img/paintings/Sabhāva-4.png",
+          "type": "image",
+          "width": 823,
+          "height": 778
+        },
+        {
+          "src": "assets/img/paintings/Sabhāva-5.png",
+          "type": "image",
+          "width": 823,
+          "height": 778
+        },
+        {
+          "src": "assets/img/paintings/Sabhāva-6.png",
           "type": "image",
           "width": 823,
           "height": 778
@@ -559,6 +573,20 @@ window.INFINITE_GALLERY_MEDIA = {
     },
     {
       "id": "paintings-28",
+      "category": "paintings",
+      "collection": "Paintings",
+      "title": "Sāṃkhya",
+      "media": [
+        {
+          "src": "assets/img/paintings/Sāṃkhya.png",
+          "type": "image",
+          "width": 823,
+          "height": 778
+        }
+      ]
+    },
+    {
+      "id": "paintings-29",
       "category": "paintings",
       "collection": "Paintings",
       "title": "Stillhet",
@@ -572,19 +600,19 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-29",
+      "id": "paintings-30",
       "category": "paintings",
       "collection": "Paintings",
       "title": "Tathā",
       "media": [
         {
-          "src": "assets/img/paintings/Tathā-1.png",
+          "src": "assets/img/paintings/Tathā-1.png",
           "type": "image",
           "width": 1434,
           "height": 1167
         },
         {
-          "src": "assets/img/paintings/Tathā-2.png",
+          "src": "assets/img/paintings/Tathā-2.png",
           "type": "image",
           "width": 874,
           "height": 774
@@ -592,7 +620,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-30",
+      "id": "paintings-31",
       "category": "paintings",
       "collection": "Paintings",
       "title": "Tathata",
@@ -606,7 +634,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-31",
+      "id": "paintings-32",
       "category": "paintings",
       "collection": "Paintings",
       "title": "Taxi Driver",
@@ -620,7 +648,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "paintings-32",
+      "id": "paintings-33",
       "category": "paintings",
       "collection": "Paintings",
       "title": "tupac",
@@ -721,36 +749,20 @@ window.INFINITE_GALLERY_MEDIA = {
       "id": "digital-7",
       "category": "digital",
       "collection": "Digital",
-      "title": "Cat",
+      "title": "Colouring",
       "media": [
         {
           "src": "assets/img/Digital Art HD/Colouring 1.png",
           "type": "image",
           "width": 4167,
           "height": 4167
-        }
-      ]
-    },
-    {
-      "id": "digital-7-2",
-      "category": "digital",
-      "collection": "Digital",
-      "title": "Monster",
-      "media": [
+        },
         {
           "src": "assets/img/Digital Art HD/Colouring 2.png",
           "type": "image",
           "width": 4167,
           "height": 4167
-        }
-      ]
-    },
-    {
-      "id": "digital-7-3",
-      "category": "digital",
-      "collection": "Digital",
-      "title": "Clown",
-      "media": [
+        },
         {
           "src": "assets/img/Digital Art HD/Colouring 3.png",
           "type": "image",
@@ -870,10 +882,42 @@ window.INFINITE_GALLERY_MEDIA = {
       "title": "Kalyāṇa-mittatā",
       "media": [
         {
-          "src": "assets/img/Digital Art HD/Kalyāṇa-mittatā.png",
+          "src": "assets/img/Digital Art HD/Kalyāṇa-mittatā.png",
           "type": "image",
           "width": 1988,
           "height": 1320
+        }
+      ]
+    },
+    {
+      "id": "digital-16",
+      "category": "digital",
+      "collection": "Digital",
+      "title": "Lysergic Juddering",
+      "media": [
+        {
+          "src": "assets/img/Digital Art HD/Lysergic Juddering 1.png",
+          "type": "image",
+          "width": 17213,
+          "height": 15238
+        },
+        {
+          "src": "assets/img/Digital Art HD/Lysergic Juddering 2.png",
+          "type": "image",
+          "width": 16904,
+          "height": 15268
+        },
+        {
+          "src": "assets/img/Digital Art HD/Lysergic Juddering 3.png",
+          "type": "image",
+          "width": 16186,
+          "height": 15271
+        },
+        {
+          "src": "assets/img/Digital Art HD/Lysergic Juddering 4.png",
+          "type": "image",
+          "width": 17287,
+          "height": 15303
         }
       ]
     },
@@ -937,6 +981,20 @@ window.INFINITE_GALLERY_MEDIA = {
       "id": "graphic-design-1",
       "category": "graphic-design",
       "collection": "Graphic Design",
+      "title": "autocitee-tag",
+      "media": [
+        {
+          "src": "assets/img/Graphic Design/autocitee-tag.png",
+          "type": "image",
+          "width": 3137,
+          "height": 3136
+        }
+      ]
+    },
+    {
+      "id": "graphic-design-2",
+      "category": "graphic-design",
+      "collection": "Graphic Design",
       "title": "Be Like Us 2020",
       "media": [
         {
@@ -948,7 +1006,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-2",
+      "id": "graphic-design-3",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Jacked Up Shirt",
@@ -962,7 +1020,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-3",
+      "id": "graphic-design-4",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Lotzah design",
@@ -976,7 +1034,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-4",
+      "id": "graphic-design-5",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "New Skies 2025",
@@ -1044,7 +1102,21 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-5",
+      "id": "graphic-design-6",
+      "category": "graphic-design",
+      "collection": "Graphic Design",
+      "title": "business cards final",
+      "media": [
+        {
+          "src": "assets/img/Graphic Design/Palmier/business cards final.png",
+          "type": "image",
+          "width": 16858,
+          "height": 9633
+        }
+      ]
+    },
+    {
+      "id": "graphic-design-7",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Cocktails menu",
@@ -1058,7 +1130,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-6",
+      "id": "graphic-design-8",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Iced drink menu",
@@ -1072,33 +1144,27 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-7",
+      "id": "graphic-design-9",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Menu",
       "media": [
         {
-          "src": "assets/img/Graphic Design Thumbnails/Palmier/menu1.png",
+          "src": "assets/img/Graphic Design/Palmier/Menu 1.png",
           "type": "image",
-          "width": 5996,
+          "width": 3000,
           "height": 4287
         },
         {
-          "src": "assets/img/Graphic Design Thumbnails/Palmier/menu2.png",
+          "src": "assets/img/Graphic Design/Palmier/Menu 2.png",
           "type": "image",
-          "width": 5999,
-          "height": 3901
-        },
-        {
-          "src": "assets/img/Graphic Design Thumbnails/Palmier/menu3.png",
-          "type": "image",
-          "width": 6020,
-          "height": 3551
+          "width": 3000,
+          "height": 4287
         }
       ]
     },
     {
-      "id": "graphic-design-8",
+      "id": "graphic-design-10",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Pastry Tag",
@@ -1112,7 +1178,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-9",
+      "id": "graphic-design-11",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "tea",
@@ -1126,7 +1192,77 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-10",
+      "id": "graphic-design-12",
+      "category": "graphic-design",
+      "collection": "Graphic Design",
+      "title": "cocktails:iceddrinks",
+      "media": [
+        {
+          "src": "assets/img/Graphic Design/Palmier/Website Videos/cocktails:iceddrinks.m4v",
+          "type": "video",
+          "width": 16,
+          "height": 9
+        }
+      ]
+    },
+    {
+      "id": "graphic-design-13",
+      "category": "graphic-design",
+      "collection": "Graphic Design",
+      "title": "coffee",
+      "media": [
+        {
+          "src": "assets/img/Graphic Design/Palmier/Website Videos/coffee.m4v",
+          "type": "video",
+          "width": 16,
+          "height": 9
+        }
+      ]
+    },
+    {
+      "id": "graphic-design-14",
+      "category": "graphic-design",
+      "collection": "Graphic Design",
+      "title": "cofffeeshelf",
+      "media": [
+        {
+          "src": "assets/img/Graphic Design/Palmier/Website Videos/cofffeeshelf.m4v",
+          "type": "video",
+          "width": 16,
+          "height": 9
+        }
+      ]
+    },
+    {
+      "id": "graphic-design-15",
+      "category": "graphic-design",
+      "collection": "Graphic Design",
+      "title": "food",
+      "media": [
+        {
+          "src": "assets/img/Graphic Design/Palmier/Website Videos/food.m4v",
+          "type": "video",
+          "width": 16,
+          "height": 9
+        }
+      ]
+    },
+    {
+      "id": "graphic-design-16",
+      "category": "graphic-design",
+      "collection": "Graphic Design",
+      "title": "hours:location",
+      "media": [
+        {
+          "src": "assets/img/Graphic Design/Palmier/Website Videos/hours:location.m4v",
+          "type": "video",
+          "width": 16,
+          "height": 9
+        }
+      ]
+    },
+    {
+      "id": "graphic-design-17",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Wifi Card",
@@ -1140,21 +1276,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-10a",
-      "category": "graphic-design",
-      "collection": "Graphic Design",
-      "title": "Business Cards",
-      "media": [
-        {
-          "src": "assets/img/Graphic Design/Palmier/business cards final.png",
-          "type": "image",
-          "width": 16858,
-          "height": 9633
-        }
-      ]
-    },
-    {
-      "id": "graphic-design-11",
+      "id": "graphic-design-18",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "SATI LOGO",
@@ -1168,7 +1290,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-12",
+      "id": "graphic-design-19",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Explosion",
@@ -1182,7 +1304,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-13",
+      "id": "graphic-design-20",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "ModernText",
@@ -1196,7 +1318,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-14",
+      "id": "graphic-design-21",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Neon",
@@ -1210,7 +1332,21 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-16",
+      "id": "graphic-design-22",
+      "category": "graphic-design",
+      "collection": "Graphic Design",
+      "title": "OldTimy",
+      "media": [
+        {
+          "src": "assets/img/Graphic Design/THSCO/Other/OldTimy.png",
+          "type": "image",
+          "width": 4972,
+          "height": 4972
+        }
+      ]
+    },
+    {
+      "id": "graphic-design-23",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Sweater",
@@ -1224,7 +1360,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-17",
+      "id": "graphic-design-24",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Traffic Light",
@@ -1238,7 +1374,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-18",
+      "id": "graphic-design-25",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Which Sauces?",
@@ -1252,7 +1388,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-19",
+      "id": "graphic-design-26",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Black Coffee & Bourbon",
@@ -1272,7 +1408,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-20",
+      "id": "graphic-design-27",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Hab_Herb",
@@ -1292,7 +1428,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-21",
+      "id": "graphic-design-28",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Hab_Mango",
@@ -1312,7 +1448,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-22",
+      "id": "graphic-design-29",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Peppers_pickles",
@@ -1332,7 +1468,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-23",
+      "id": "graphic-design-30",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Silver&Ghost-02",
@@ -1346,7 +1482,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-24",
+      "id": "graphic-design-31",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "UrbanRootsRoastedRed",
@@ -1378,7 +1514,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-25",
+      "id": "graphic-design-32",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "BrainOnFire",
@@ -1410,7 +1546,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-26",
+      "id": "graphic-design-33",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "CapsaicinGreen",
@@ -1442,7 +1578,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-27",
+      "id": "graphic-design-34",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "High on hot sauce",
@@ -1474,7 +1610,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-28",
+      "id": "graphic-design-35",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "HowManyPeopleeat",
@@ -1506,7 +1642,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-29",
+      "id": "graphic-design-36",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Scoville",
@@ -1526,7 +1662,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-30",
+      "id": "graphic-design-37",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "VitaminsDarkBlue",
@@ -1564,7 +1700,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-31",
+      "id": "graphic-design-38",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "Wakefield Does Wakefield",
@@ -1578,7 +1714,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "graphic-design-32",
+      "id": "graphic-design-39",
       "category": "graphic-design",
       "collection": "Graphic Design",
       "title": "WE DON'T CARE Cover Art",
@@ -1595,62 +1731,6 @@ window.INFINITE_GALLERY_MEDIA = {
       "id": "photography-1",
       "category": "photography",
       "collection": "Photography",
-      "title": "Bird",
-      "media": [
-        {
-          "src": "assets/img/Photography/Bird.png",
-          "type": "image",
-          "width": 3456,
-          "height": 2460
-        }
-      ]
-    },
-    {
-      "id": "photography-2",
-      "category": "photography",
-      "collection": "Photography",
-      "title": "Frog",
-      "media": [
-        {
-          "src": "assets/img/Photography/Frog.png",
-          "type": "image",
-          "width": 3456,
-          "height": 2460
-        }
-      ]
-    },
-    {
-      "id": "photography-3",
-      "category": "photography",
-      "collection": "Photography",
-      "title": "Bong",
-      "media": [
-        {
-          "src": "assets/img/Photography/Bong.png",
-          "type": "image",
-          "width": 1191,
-          "height": 845
-        }
-      ]
-    },
-    {
-      "id": "photography-4",
-      "category": "photography",
-      "collection": "Photography",
-      "title": "Lauriane",
-      "media": [
-        {
-          "src": "assets/img/Photography/Lauriane.png",
-          "type": "image",
-          "width": 3456,
-          "height": 5376
-        }
-      ]
-    },
-    {
-      "id": "photography-5",
-      "category": "photography",
-      "collection": "Photography",
       "title": "Beaver",
       "media": [
         {
@@ -1662,35 +1742,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "photography-6",
-      "category": "photography",
-      "collection": "Photography",
-      "title": "Lights",
-      "media": [
-        {
-          "src": "assets/img/Photography/Lights.png",
-          "type": "image",
-          "width": 1191,
-          "height": 845
-        }
-      ]
-    },
-    {
-      "id": "photography-7",
-      "category": "photography",
-      "collection": "Photography",
-      "title": "Canoe",
-      "media": [
-        {
-          "src": "assets/img/Photography/Canoe.png",
-          "type": "image",
-          "width": 1191,
-          "height": 845
-        }
-      ]
-    },
-    {
-      "id": "photography-8",
+      "id": "photography-2",
       "category": "photography",
       "collection": "Photography",
       "title": "Bird 2",
@@ -1704,13 +1756,27 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "photography-9",
+      "id": "photography-3",
       "category": "photography",
       "collection": "Photography",
-      "title": "Street Light",
+      "title": "Bird",
       "media": [
         {
-          "src": "assets/img/Photography/Street Light.png",
+          "src": "assets/img/Photography/Bird.png",
+          "type": "image",
+          "width": 3456,
+          "height": 2460
+        }
+      ]
+    },
+    {
+      "id": "photography-4",
+      "category": "photography",
+      "collection": "Photography",
+      "title": "Bong",
+      "media": [
+        {
+          "src": "assets/img/Photography/Bong.png",
           "type": "image",
           "width": 1191,
           "height": 845
@@ -1718,63 +1784,7 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "photography-10",
-      "category": "photography",
-      "collection": "Photography",
-      "title": "Web",
-      "media": [
-        {
-          "src": "assets/img/Photography/Web.png",
-          "type": "image",
-          "width": 1191,
-          "height": 845
-        }
-      ]
-    },
-    {
-      "id": "photography-11",
-      "category": "photography",
-      "collection": "Photography",
-      "title": "Lens",
-      "media": [
-        {
-          "src": "assets/img/Photography/Lens.png",
-          "type": "image",
-          "width": 1191,
-          "height": 845
-        }
-      ]
-    },
-    {
-      "id": "photography-12",
-      "category": "photography",
-      "collection": "Photography",
-      "title": "Spin",
-      "media": [
-        {
-          "src": "assets/img/Photography/Spin.png",
-          "type": "image",
-          "width": 1191,
-          "height": 845
-        }
-      ]
-    },
-    {
-      "id": "photography-13",
-      "category": "photography",
-      "collection": "Photography",
-      "title": "Frozen",
-      "media": [
-        {
-          "src": "assets/img/Photography/Frozen.png",
-          "type": "image",
-          "width": 1191,
-          "height": 845
-        }
-      ]
-    },
-    {
-      "id": "photography-14",
+      "id": "photography-5",
       "category": "photography",
       "collection": "Photography",
       "title": "Bug",
@@ -1788,7 +1798,21 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "photography-15",
+      "id": "photography-6",
+      "category": "photography",
+      "collection": "Photography",
+      "title": "Canoe",
+      "media": [
+        {
+          "src": "assets/img/Photography/Canoe.png",
+          "type": "image",
+          "width": 1191,
+          "height": 845
+        }
+      ]
+    },
+    {
+      "id": "photography-7",
       "category": "photography",
       "collection": "Photography",
       "title": "Erik & Jeremie",
@@ -1802,7 +1826,35 @@ window.INFINITE_GALLERY_MEDIA = {
       ]
     },
     {
-      "id": "photography-16",
+      "id": "photography-8",
+      "category": "photography",
+      "collection": "Photography",
+      "title": "Frog",
+      "media": [
+        {
+          "src": "assets/img/Photography/Frog.png",
+          "type": "image",
+          "width": 3456,
+          "height": 2460
+        }
+      ]
+    },
+    {
+      "id": "photography-9",
+      "category": "photography",
+      "collection": "Photography",
+      "title": "Frozen",
+      "media": [
+        {
+          "src": "assets/img/Photography/Frozen.png",
+          "type": "image",
+          "width": 1191,
+          "height": 845
+        }
+      ]
+    },
+    {
+      "id": "photography-10",
       "category": "photography",
       "collection": "Photography",
       "title": "Kiwi",
@@ -1812,6 +1864,90 @@ window.INFINITE_GALLERY_MEDIA = {
           "type": "image",
           "width": 761,
           "height": 1201
+        }
+      ]
+    },
+    {
+      "id": "photography-11",
+      "category": "photography",
+      "collection": "Photography",
+      "title": "Lauriane",
+      "media": [
+        {
+          "src": "assets/img/Photography/Lauriane.png",
+          "type": "image",
+          "width": 3456,
+          "height": 5376
+        }
+      ]
+    },
+    {
+      "id": "photography-12",
+      "category": "photography",
+      "collection": "Photography",
+      "title": "Lens",
+      "media": [
+        {
+          "src": "assets/img/Photography/Lens.png",
+          "type": "image",
+          "width": 1191,
+          "height": 845
+        }
+      ]
+    },
+    {
+      "id": "photography-13",
+      "category": "photography",
+      "collection": "Photography",
+      "title": "Lights",
+      "media": [
+        {
+          "src": "assets/img/Photography/Lights.png",
+          "type": "image",
+          "width": 1191,
+          "height": 845
+        }
+      ]
+    },
+    {
+      "id": "photography-14",
+      "category": "photography",
+      "collection": "Photography",
+      "title": "Spin",
+      "media": [
+        {
+          "src": "assets/img/Photography/Spin.png",
+          "type": "image",
+          "width": 1191,
+          "height": 845
+        }
+      ]
+    },
+    {
+      "id": "photography-15",
+      "category": "photography",
+      "collection": "Photography",
+      "title": "Street Light",
+      "media": [
+        {
+          "src": "assets/img/Photography/Street Light.png",
+          "type": "image",
+          "width": 1191,
+          "height": 845
+        }
+      ]
+    },
+    {
+      "id": "photography-16",
+      "category": "photography",
+      "collection": "Photography",
+      "title": "Web",
+      "media": [
+        {
+          "src": "assets/img/Photography/Web.png",
+          "type": "image",
+          "width": 1191,
+          "height": 845
         }
       ]
     },
